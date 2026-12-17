@@ -43,3 +43,4 @@ build
 postcss.config.js
 .wordpress-org
 .ai
+.claude/
